@@ -1,2 +1,2 @@
 - [原稿メモ](https://github.com/gurezo/tech-book-vol18/wiki/%E5%8E%9F%E7%A8%BF%E4%BD%9C%E6%88%90%E3%83%A1%E3%83%A2)
-- [技術書典18新刊作成メモ](https://github.com/gurezo/tech-book-vol18/wiki/%E6%8A%80%E8%A1%93%E6%9B%B8%E5%85%B818-%E4%BD%9C%E6%88%90%E3%83%A1%E3%83%A2)
+- [技術書典18新刊作成メモ](https://github.com/gurezo/tech-book-vol18/wiki/%E6%8A%80%E8%A1%93%E6%9B%B8%E5%85%B818%E6%96%B0%E5%88%8A%E4%BD%9C%E6%88%90%E3%83%A1%E3%83%A2)
