@@ -1,1 +1,2 @@
-tbd
+- [原稿メモ](https://github.com/gurezo/tech-book-vol18/wiki/%E5%8E%9F%E7%A8%BF%E4%BD%9C%E6%88%90%E3%83%A1%E3%83%A2)
+- []()
